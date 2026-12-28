@@ -2,7 +2,7 @@
 
 创维（Skyworth）Y2Pro 电视盒子的 **slimBOXtv ATV 9.18** 固件备份，基于 Amlogic S905 平台、Android 9 (Pie)。以 Amlogic USB Burning Tool 线刷包（`.img`）形式提供。
 
-> **下载固件**：请前往本仓库 [Releases](https://github.com/Q-God/slimbox9.18-y2pro-firmware/releases/latest) 下载附件 `slimbox9.18-y2pro-final.img`。
+> **下载固件**：请前往本仓库 [Releases](https://github.com/Q-God/lb2204-slimbox9.18-y2pro-firmware/releases/latest) 下载附件 `slimbox9.18-y2pro-final.img`。
 >
 > 固件体积约 **1.23 GiB**，超过 GitHub 单文件 100 MB 限制且超出免费 Git LFS 的 1 GB 配额，因此以 **Release 附件**（单文件上限 2 GB）发布，不直接提交到仓库代码中。
 
@@ -107,7 +107,7 @@ eb709bba232a36a049d7e136e2df6c20a1bb2dc54f6f5e7816c9a77616ea0f65
 
 ```bash
 # 1. 推送 README
-git remote add origin https://github.com/Q-God/slimbox9.18-y2pro-firmware.git
+git remote add origin https://github.com/Q-God/lb2204-slimbox9.18-y2pro-firmware.git
 git branch -M main
 git push -u origin main
 
