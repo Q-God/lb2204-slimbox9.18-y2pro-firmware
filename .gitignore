@@ -1,0 +1,15 @@
+# 固件镜像体积过大，统一通过 GitHub Release 附件发布，不纳入 git 仓库
+*.img
+*.bin
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.xz
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
